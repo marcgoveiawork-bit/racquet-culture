@@ -167,3 +167,8 @@ Surya's idea, asked for by Marc. Released to live as **V1.9** on 25 Nov 2026 (Ma
 ## V1.12: toggles easier to see in dark mode (released live 26 Nov 2026)
 - The page now declares `color-scheme: dark` (with `<meta name="color-scheme">`) and `<meta name="darkreader-lock">`. Without these, Chrome's auto dark mode and the Dark Reader extension repainted the app and turned the white switch knob dark. Light theme still sets `color-scheme: light`.
 - The off switch track is a little brighter and has a thin outline.
+
+## V1.13demo: Padel People is a full club in the demo (preview only, 10 Dec 2026)
+- Padel People (House No 56-B, Birmottem Vaddo, Bastora, Goa; Hudle lists it as Socorro) is now in `ALL_VENUES`, so it is no longer under Coming soon. It has 1 padel court, Hudle booking and a map pin. `ALL_SOON` is empty.
+- Its theme is blue #1d648e with a ball-green highlight and a cream edge on the logo card. Demo data: 24 made-up home players (`ppP`, ids `dw_`) plus some players from other clubs, about 100 games, owner/admin/coach/player staff, and news.
+- It is not on the live app. To go live, add 'padelpeople' to `clubs` in config.js once the club is signed up.

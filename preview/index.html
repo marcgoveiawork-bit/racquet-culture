@@ -159,7 +159,7 @@ input:focus-visible{outline:none}
 .splash{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(70% 60% at 50% 40%,var(--splash-d),var(--bg));animation:sOut 2s ease forwards}
 .splash img{width:min(300px,70vw);height:auto;animation:sLogo 2s var(--ease) forwards}
 /* every club opens on its logo inside a rounded card in the club's colours (Sunday and Floresta have the card drawn into their logo files) */
-.splash .v-rc img,.splash .v-aer img,.splash .v-coplay img,.splash .v-assagao img,.splash .v-roundtwo img,.splash .v-coco img,.splash .v-cocoanjuna img,.splash .v-padelinho img{--cw:min(260px,64vw);box-sizing:border-box;width:var(--cw);height:auto;aspect-ratio:600/330;object-fit:contain;padding:calc(var(--cw)*.1) calc(var(--cw)*.13);border-radius:calc(var(--cw)*.08)}
+.splash .v-rc img,.splash .v-aer img,.splash .v-coplay img,.splash .v-assagao img,.splash .v-roundtwo img,.splash .v-coco img,.splash .v-cocoanjuna img,.splash .v-padelinho img,.splash .v-padelpeople img{--cw:min(260px,64vw);box-sizing:border-box;width:var(--cw);height:auto;aspect-ratio:600/330;object-fit:contain;padding:calc(var(--cw)*.1) calc(var(--cw)*.13);border-radius:calc(var(--cw)*.08)}
 .splash .v-rc img{background:linear-gradient(135deg,#6d52bb,#5a3f9f 60%,#4a3289);padding:calc(var(--cw)*.07) calc(var(--cw)*.12)}
 .splash .s1{margin-top:26px;color:var(--muted);font-size:15px;animation:rise .8s var(--ease) .2s both}
 .splash .s2{margin-top:6px;font:500 30px/1.2 var(--display);animation:rise .8s var(--ease) .32s both}
@@ -1089,6 +1089,11 @@ a.btn{text-decoration:none}
 @keyframes wDot{0%,100%{opacity:.3;transform:translateY(0)}50%{opacity:1;transform:translateY(-6px)}}
 .yetcard .mi{background:rgba(220,245,90,.16);color:var(--ball)}[data-theme="light"] .yetcard .mi{color:#6b7d00}
 /* Padel People (coming soon): navy court blue, cream lines, ball yellow */
+:root[data-venue="padelpeople"]{--brand:#1d648e;--brand-hi:#d4e04a;--br-rgb:29,100,142;--hi-rgb:212,224,74;--brand-pale:#dcebf4;--brand-hi2:#e8ef9a;--g1:#3a86b8;--g2:#1d648e;--g3:#124a6b;--sh1:#0b2f46;--sh2:#072233;--splash-d:#0d3a57;--splash-l:#eef5f9;--pop-rgb:10,35,55;--bg-rgb:4,17,27;--dock-rgb:8,26,40;--bgl-rgb:243,247,250;--ln-rgb:30,100,142}
+:root[data-venue="padelpeople"]:not([data-theme="light"]){--bg:#04111b;--bg2:#071a28;--card:#0b2536;--card2:#102f45;--ink:#f4f8fb;--muted:#a9bfcf;--faint:#6c8698;--brand-soft:rgba(212,224,74,.14)}
+:root[data-venue="padelpeople"][data-theme="light"]{--brand-hi:#1d648e;--hi-rgb:29,100,142;--bg:#f3f7fa;--bg2:#e4eef4;--card2:#ecf3f8;--wr:15,60,90;--ink:#0b2232;--muted:#4a6475;--faint:#8399a8;--brand-soft:rgba(29,100,142,.08)}
+.vjoin[data-venue="padelpeople"]{--brand:#1d648e;--brand-hi:#d4e04a;--br-rgb:29,100,142;--hi-rgb:212,224,74;--g1:#3a86b8;--g2:#1d648e;--g3:#124a6b}
+.splash .v-padelpeople img{background:#1d648e;box-shadow:0 10px 30px rgba(29,100,142,.35),inset 0 0 0 3px #f6f2d9;padding:calc(var(--cw)*.03) calc(var(--cw)*.06);border-radius:18px}
 .vmark.v-padelpeople,.wmark.w-padelpeople{background:#1d648e;box-shadow:0 6px 18px rgba(29,100,142,.3),inset 0 0 0 2px #f6f2d9;padding:3px 8px!important}
 .vmark.sm.v-padelpeople{box-shadow:inset 0 0 0 1.5px #f6f2d9;padding:2px 4px!important}
 :root:not([data-theme="light"]) .vsrow[data-v="padelpeople"]{--vc:#4f9ccb}
@@ -1286,10 +1291,10 @@ a.btn{text-decoration:none}
 <div id="sheetRoot"></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" style="stop-color:var(--brand-hi)" stop-opacity=".45"/><stop offset="1" style="stop-color:var(--brand-hi)" stop-opacity="0"/></linearGradient></defs></svg>
 
-<script>window.RC_VER='1.12demo';window.RC_PREVIEW=true</script>
+<script>window.RC_VER='1.13demo';window.RC_PREVIEW=true</script>
 <script src="config.js?v=69"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
-<script src="app.js?v=123"></script>
+<script src="app.js?v=125"></script>
 <script>/* Keep the app up to date, including when it runs from the Home Screen (iPhone keeps the old page open there and there is no refresh) */
 (function(){
  var cur=((document.querySelector('script[src*="app.js?v="]')||{}).src||'').split('v=')[1];if(!cur||location.protocol==='file:')return;
